@@ -1,0 +1,5 @@
+TenureGroup,total_employees,employees_left,attrition_rate
+0-1 Years,215,75,34.88
+2-5 Years,561,87,15.51
+6-10 Years,448,55,12.28
+11+ Years,246,20,8.13
